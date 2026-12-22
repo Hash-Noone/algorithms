@@ -1,49 +1,14 @@
 # Two Pointers & Sliding Window Practice
 
-18 coding problems to practise two classic array and string techniques. The two techniques live in **separate folders** so you never mix them up:
+## Overview
 
-```
-two_pointers/        9 problems + a README explaining the technique
-sliding_window/      9 problems + a README explaining the technique
-run_all.py           run every test and see a summary
-```
+This collection contains 18 Python drills on two array and string techniques: two pointers and sliding windows. Each problem has a prompt, a starter stub, and tests you can run locally.
 
-Start by reading the README in the topic folder, then work through the problems in order.
-
-## Inside each problem folder
-
-```
-01_valid_palindrome/
-├── README.md              the question, examples, expected output, constraints, hint
-├── solution.py            your code goes here (starts as a stub)
-├── test.py                tests for your solution
-```
-
-## How to use
-
-1. Open a problem's `README.md` and read the question.
-2. Write your code in `solution.py`.
-3. Run the tests from inside that folder:
-
-```bash
-cd two_pointers/01_valid_palindrome
-python test.py          # test your solution
-```
-
-Or check everything at once from the repo root:
-
-```bash
-python run_all.py                  # all 18 problems
-python run_all.py sliding_window   # one topic only
-```
-
-`run_all.py` marks each problem **PASS**, **FAIL** or **TODO** (not started yet).
-
-Requires Python 3.8+. No packages to install; tests use the built-in `unittest`.
-
-## Problems
+## Topics
 
 ### Two Pointers
+
+Start with the [two pointers guide](two_pointers/README.md).
 
 | # | Problem | Pattern |
 |---|---------|---------|
@@ -59,6 +24,8 @@ Requires Python 3.8+. No packages to install; tests use the built-in `unittest`.
 
 ### Sliding Window
 
+Start with the [sliding window guide](sliding_window/README.md).
+
 | # | Problem | Pattern |
 |---|---------|---------|
 | 1 | [Maximum Average Subarray](sliding_window/01_maximum_average_subarray/) | Fixed-size window |
@@ -70,3 +37,31 @@ Requires Python 3.8+. No packages to install; tests use the built-in `unittest`.
 | 7 | [Permutation in String](sliding_window/07_permutation_in_string/) | Window + frequency map |
 | 8 | [Find All Anagrams in a String](sliding_window/08_find_all_anagrams/) | Window + frequency map |
 | 9 | [Minimum Window Substring](sliding_window/09_minimum_window_substring/) | Window + frequency map |
+
+## Tech Stack
+
+- Python 3.8+
+- Standard-library `unittest`; no packages to install
+
+## How to Practice
+
+1. Read the topic guide, then work through its problems in order.
+2. In each problem folder, read `README.md` for the prompt, examples, constraints, and hint. Write your implementation in `solution.py`.
+3. Run the problem's `test.py` from its folder. For example, from the repository root:
+
+```bash
+(cd two_pointers/01_valid_palindrome && python3 test.py)
+```
+
+From the repository root, run all problem tests or just one topic:
+
+```bash
+python3 run_all.py                 # All 18 problems
+python3 run_all.py sliding_window  # One topic
+```
+
+The runner reports **PASS** for passing tests, **FAIL** for other test failures, and **TODO** when tests hit a starter stub's `NotImplementedError`. Running a single test file directly against an untouched stub reports that error instead.
+
+## Why This Project Exists
+
+Practise recognising when to move two pointers and when to maintain a window. Working through several variations of each technique helps you apply the pattern to unfamiliar problems instead of memorising individual answers.
